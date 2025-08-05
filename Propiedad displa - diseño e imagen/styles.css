@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  margin: 20px 0;
+}
+
+/* Sección amarilla */
+.amarillo {
+  background: blanchedalmond;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* Sección celeste */
+.celeste {
+  background: rgb(11, 241, 134);
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* Sección roja */
+.rojo {
+  background: rgb(255, 37, 37);
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* Pie de página verde */
+.verde {
+  background: lightgreen;
+  padding: 15px;
+  font-style: italic;
+}
+
+img {
+  width: 200px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 2px 3px 6px rgba(31, 18, 18, 0.3);
+}
